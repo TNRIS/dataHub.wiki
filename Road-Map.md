@@ -12,7 +12,7 @@ Phase 1.5
 * Activating collection card will draw download extent.
 * User will be able to stay in one area and get multiple collections.
 
-![Roadmap](https://drive.google.com/file/d/1ooB_0-OfhmRBq6ilZ2N64XiCfaNukE3y/view?usp=sharing)
+
 
 Future but complicated
 * View Data in tab. (requires data pipeline to process lidar for web)
