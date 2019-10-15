@@ -1,9 +1,10 @@
 Phase 1.4 
-* Moving collection download map to details page.
+* ~~Moving collection download map to details page.~~
 * County and Quad drop downs in collection map.
 * County drop down in Search by Geography (possibility of zooming collection map to bounding box of search).
 * Model change to add 3d Buildings
 * There are some additional smaller issues in the repo that could be tackled.
+* ~~Jump to top floating action button in main catalog view~~
  
 Phase 1.5
 * Map View (User is asked if they want map or catalog view.)
