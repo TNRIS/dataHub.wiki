@@ -6,6 +6,8 @@ Phase 1.4
 * ~~Add lidar_buildings_url to lcd.models and admin.py/forms.py changes - backend~~
 * There are some additional smaller issues in the repo that could be tackled.
 * ~~Jump to top floating action button in main catalog view~~
+* ~~full screen map control for download and coverage maps~~
+* ~~converted all simple map html notes/instructions to custom mapbox controls~~
  
 Phase 1.5
 * Map View (User is asked if they want map or catalog view.)
