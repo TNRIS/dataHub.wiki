@@ -8,6 +8,7 @@ Phase 1.4
 * ~~Jump to top floating action button in main catalog view~~
 * ~~full screen map control for download and coverage maps~~
 * ~~converted all simple map html notes/instructions to custom mapbox controls~~
+* add new wms service filter capability
  
 Phase 1.5
 * Map View (User is asked if they want map or catalog view.)
