@@ -10,15 +10,13 @@ Phase 1.4
 * ~~converted html buttons/instructions in collection download and coverage maps to custom mapbox controls~~
 * add new wms service filter capability
 * only show header with search, etc in main catalog view
- 
+
 Phase 1.5
 * Map View (User is asked if they want map or catalog view.)
 * Catalog view is like it is now.
 * Map View will allow the user to interact with both map and smaller collection cards. 
 * Activating collection card will draw download extent.
 * User will be able to stay in one area and get multiple collections.
-
-
 
 Future but complicated
 * View Data in tab. (requires data pipeline to process lidar for web)
